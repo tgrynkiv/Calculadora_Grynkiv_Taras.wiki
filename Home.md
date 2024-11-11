@@ -1,17 +1,5 @@
-# Calculadora Grynkiv Taras
-function printarNumero(numero){     // aquesta funcio permet printar numeros, mostrara el operand (1 o 2) segons hi hagi o no operador                             
-            if(operador === ""){
-                if(operand1.length < MAXIM_NUMERO_OPERADOR){    //fem ser .length per optenir la llargada de la cadena 
-                    operand1 += numero;             // el += concatena cadenes
-                    mostrarPerPantalla(operand1);
-                }else{
-                    mostrarError("Error: El numero es massa llarg");
-                }
-            }else{
-                if(operand2.length < MAXIM_NUMERO_OPERADOR){
-                operand2 += numero;
-                mostrarPerPantalla(operand2);
-            }else{
-                mostrarError("Error: El numero es massa llarg");
-            }
-        }
+###  Calculadora Grynkiv Taras
+var operand1 = ""; //variable per guardar operand1
+var operand2 = "";  //variable per guardar operand2
+var operador = "";  //variable per guardar operador (+,-,*,/)
+const MAXIM_NUMERO_OPERADOR = 5; //definim constarnt per mes endevant limitar la llargada dels operands
